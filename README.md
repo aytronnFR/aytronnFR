@@ -1,26 +1,26 @@
 <div align="center">
 
-# Salut, moi c'est Titouan 👋
+# Hi, I'm Titouan 👋
 
-### Développeur Backend & Fullstack — Java, Kotlin et architectures web
+### Backend & Fullstack Developer — Java, Kotlin and web architecture
 
-Je transforme des besoins complexes en applications fiables, rapides et prêtes à évoluer.
+I turn complex requirements into reliable, fast and scalable applications.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aytronn.com-C7FF4A?style=for-the-badge&logo=vercel&logoColor=111111)](https://aytronn.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Titouan_Despierres-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/titouan-despierres-30202120b/)
-[![Email](https://img.shields.io/badge/Me_contacter-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@titouandespierres.fr)
+[![Email](https://img.shields.io/badge/Get_in_touch-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@titouandespierres.fr)
 
 </div>
 
-## À propos
+## About me
 
-- 📍 Basé à **Toulouse**, disponible pour collaborer à distance
-- 💼 **5+ ans d'expérience** en développement backend et fullstack
-- 🧩 Spécialisé dans les **API**, les architectures robustes et les produits web sur mesure
-- 🛠️ J'interviens de la conception technique à la mise en production
-- 🚀 Sensible à la qualité, à la performance, au DevOps et à l'expérience produit
+- 📍 Based in **Toulouse, France**, available for remote collaboration
+- 💼 **5+ years of experience** in backend and fullstack development
+- 🧩 Specialized in **APIs**, robust architectures and custom web products
+- 🛠️ Working across the entire lifecycle, from technical design to production
+- 🚀 Focused on quality, performance, DevOps and product experience
 
-## Stack principale
+## Core stack
 
 ### Backend
 
@@ -46,28 +46,28 @@ Je transforme des besoins complexes en applications fiables, rapides et prêtes 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## Ce que je construis
+## What I build
 
 ```text
-Architecture & APIs       Concevoir des systèmes clairs, robustes et scalables
-Produits web              Du modèle de données jusqu'à l'interface utilisateur
-Modernisation             Faire évoluer l'existant sans interrompre le produit
-Industrialisation         Tests, conteneurs, CI/CD, observabilité et déploiement
+Architecture & APIs       Clear, robust and scalable systems
+Web products              From data models to user-facing interfaces
+Modernization             Evolving existing systems without disrupting the product
+Engineering enablement    Testing, containers, CI/CD, observability and deployment
 ```
 
-## En ce moment
+## Currently
 
-- Développement de services backend avec **Java, Kotlin et Spring Boot**
-- Conception d'applications fullstack modernes avec **TypeScript et Next.js**
-- Exploration des architectures distribuées, de l'automatisation et des usages concrets de l'IA
-- Contribution à des projets open source, notamment autour de l'écosystème Java
+- Building backend services with **Java, Kotlin and Spring Boot**
+- Creating modern fullstack applications with **TypeScript and Next.js**
+- Exploring distributed systems, automation and practical AI applications
+- Contributing to open-source projects, especially across the Java ecosystem
 
 ---
 
 <div align="center">
 
-### Une idée ambitieuse à transformer en produit fiable ?
+### Have an ambitious idea that needs to become a reliable product?
 
-[Découvrir mon travail](https://aytronn.com/) · [Me contacter](mailto:contact@titouandespierres.fr)
+[Explore my work](https://aytronn.com/) · [Get in touch](mailto:contact@titouandespierres.fr)
 
 </div>
