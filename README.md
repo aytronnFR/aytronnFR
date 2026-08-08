@@ -68,6 +68,6 @@ Engineering enablement    Testing, containers, CI/CD, observability and deployme
 
 ### Have an ambitious idea that needs to become a reliable product?
 
-[Explore my work](https://aytronn.com/) · [Get in touch](mailto:contact@titouandespierres.fr)
+[Explore my work](https://titouandespierres.com/) · [Get in touch](mailto:contact@titouandespierres.fr)
 
 </div>
